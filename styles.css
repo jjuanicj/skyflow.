@@ -1,0 +1,170 @@
+/* ====== ESTILOS GENERALES ====== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6ff;
+  color: #333;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+/* ====== HEADER ====== */
+header {
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+/* ====== MENÚ ESCRITORIO ====== */
+.nav-desktop {
+  display: none; /* Oculto en móvil */
+  gap: 20px;
+}
+
+.nav-desktop a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.nav-desktop a:hover {
+  color: #4a4aff;
+}
+
+/* ====== MENÚ MÓVIL ====== */
+.nav-mobile {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.hamburger {
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #4a4aff;
+}
+
+/* Menú móvil oculto */
+.menu-mobile-oculto {
+  display: none;
+  flex-direction: column;
+  background-color: white;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.menu-mobile-visible {
+  display: flex;
+}
+
+.menu-mobile-oculto a {
+  padding: 10px 0;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* ====== HERO ====== */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #4a4aff, #7f7fff);
+  color: white;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  background-color: white;
+  color: #4a4aff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background-color: #e6e6ff;
+}
+
+.mensaje-oculto {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  display: none;
+}
+
+/* ====== FEATURES ====== */
+.features {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  width: 200px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ====== TESTIMONIOS ====== */
+.testimonios {
+  padding: 50px 20px;
+  background-color: #eef0ff;
+  text-align: center;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #4a4aff;
+  color: white;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ====== RESPONSIVE MENÚ ====== */
+@media (min-width: 768px) {
+  .nav-desktop {
+    display: flex; /* Mostrar en escritorio */
+  }
+
+  .nav-mobile {
+    display: none; /* Ocultar en escritorio */
+  }
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #4a4aff;
+  justify-content:center
+}
